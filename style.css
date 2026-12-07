@@ -792,7 +792,7 @@ body {
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: 0;
-  text-align: center;
+  text-align: left;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
